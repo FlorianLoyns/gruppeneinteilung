@@ -80,6 +80,8 @@ Verantwortlich: Florian Loyns. Pflichtangaben nach § 5 DDG und Kontakt: [Impres
 
 Nutzen, anpassen und weitergeben ist ausdrücklich erwünscht — auch im kommerziellen Kontext. Bei den Inhalten gilt: Namensnennung und Weitergabe bearbeiteter Fassungen unter denselben Bedingungen.
 
+Fremde Bestandteile behalten ihre eigene Lizenz: die eingebettete Schrift Inter ([SIL OFL 1.1](LICENSE-Inter.txt)) und die Bibliothek JSZip für den Word-Import und -Export ([MIT, mit allen eingebundenen Paketen](LICENSE-JSZip.md)).
+
 
 ---
 
