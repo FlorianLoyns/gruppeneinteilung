@@ -1039,7 +1039,7 @@ async function downloadWord() {
   if (!window.JSZip) {
     await new Promise((res, rej) => {
       const s = document.createElement('script');
-      s.src = 'https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js';
+      s.src = 'jszip.min.js';
       s.onload = res; s.onerror = rej;
       document.head.appendChild(s);
     });
@@ -1390,11 +1390,11 @@ document.getElementById('importDocx').addEventListener('change', async (e) => {
 });
 
 async function extractDocxText(arrayBuffer) {
-  // Lade JSZip dynamisch (CDN)
+  // JSZip bei Bedarf aus dem eigenen Ordner laden (kein externer Server)
   if (!window.JSZip) {
     await new Promise((resolve, reject) => {
       const s = document.createElement('script');
-      s.src = 'https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js';
+      s.src = 'jszip.min.js';
       s.onload = resolve; s.onerror = reject;
       document.head.appendChild(s);
     });
