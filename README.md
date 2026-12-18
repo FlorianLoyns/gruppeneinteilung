@@ -3,10 +3,10 @@
 **Gruppen bilden – flexibel, transparent, sofort einsatzbereit**
 
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE) [![Inhalte: CC BY-SA 4.0](https://img.shields.io/badge/Inhalte-CC%20BY--SA%204.0-blue.svg)](LICENSE-CONTENT.md)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-blue)](https://florianloyns.github.io/gruppeneinteilung/index.html)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-blue)](https://florianloyns.com/gruppeneinteilung/index.html)
 ![Keine Abhängigkeiten](https://img.shields.io/badge/Abh%C3%A4ngigkeiten-keine-brightgreen)
 
-Hier klicken zum Ausprobieren: [index.html](https://florianloyns.github.io/gruppeneinteilung/)
+Hier klicken zum Ausprobieren: [index.html](https://florianloyns.com/gruppeneinteilung/)
 
 ---
 
@@ -64,7 +64,7 @@ Gruppeneinteilungen kosten im Unterricht Zeit und erzeugen Diskussionen. Dieses 
 
 ## Schnellstart
 
-1. [`index.html`](index.html) herunterladen oder [online testen](https://florianloyns.github.io/gruppeneinteilung/)
+1. [`index.html`](index.html) herunterladen oder [online testen](https://florianloyns.com/gruppeneinteilung/)
 2. Im Browser öffnen – funktioniert lokal ohne Server
 3. Namen eingeben, Methode wählen, Gruppen bilden
 4. Bei Bedarf per Drag & Drop nachbearbeiten und als Word oder PDF exportieren
