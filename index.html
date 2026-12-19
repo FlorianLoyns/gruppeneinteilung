@@ -470,6 +470,9 @@ footer a { display: inline-block; padding: 12px 0; }
 .method-card .mc-desc, .group-count { font-size: 12px; }
 @media (max-width: 720px) { .row > .field { flex: 1 1 auto !important; } }
 .member-chip, .tag-chip { border-radius: 8px; }
+
+/* Fußzeile: Hausstandard, zwei Links mittig */
+footer, footer.site-foot { justify-content: center; gap: 8px; text-align: center; }
 </style>
 <script type="application/ld+json">
 {
@@ -1555,9 +1558,9 @@ function showUndoToast(msg, undoFn) {
 </script>
 
 <footer class="site-foot">
-  <a href="https://florianloyns.com/Impressum/" target="_blank" rel="noopener noreferrer">Impressum</a>
-  <a href="https://github.com/FlorianLoyns/gruppeneinteilung" target="_blank" rel="noopener noreferrer">GitHub</a>
-  <a href="https://www.linkedin.com/in/florianloyns/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  <a href="https://florianloyns.com/">Weitere Werkzeuge</a>
+  <span aria-hidden="true">·</span>
+  <a href="https://florianloyns.com/Impressum/" target="_blank" rel="noopener noreferrer">Impressum &amp; Datenschutz</a>
 </footer>
 
 </body>
